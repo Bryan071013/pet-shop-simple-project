@@ -1,0 +1,85 @@
+/*
+  RESPONSIVE MISSIONS · Happy Paws Pet Shop
+  This website looks fine on a laptop... but try it on a phone!
+  Press F12, then Ctrl + Shift + M (or click the phone icon) and pick a phone.
+  Fix it with the 5 missions in lesson.html. Only change THIS file
+  (and the one missing line in index.html).
+*/
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #FFF8EE;
+  color: #1d2433;
+}
+
+.top {
+  background-color: #F59E0B;
+  color: white;
+  padding: 16px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.top h1 {
+  margin: 0;
+  font-size: 36px;
+}
+
+nav a {
+  color: white;
+  font-weight: bold;
+  text-decoration: none;
+  margin-left: 16px;
+}
+
+/* Mission 3: this picture is always 1200px wide 😬 */
+.banner {
+  width: 1200px;
+  display: block;
+}
+
+/* Mission 2: this page is always 1000px wide 😬 */
+.page {
+  width: 1000px;
+  margin: 20px auto;
+  display: flex;
+  gap: 20px;
+}
+
+.main-column {
+  flex: 2;
+  background-color: white;
+  padding: 20px;
+  border-radius: 16px;
+}
+
+.sidebar {
+  flex: 1;
+  background-color: white;
+  padding: 20px;
+  border-radius: 16px;
+}
+
+/* Mission 4: the cards never move to a new line */
+.cards {
+  display: flex;
+  gap: 12px;
+}
+
+.card {
+  width: 220px;
+  background-color: #FFF1D6;
+  border-radius: 14px;
+  padding: 14px;
+  text-align: center;
+  font-size: 30px;
+}
+
+.card h3, .card p {
+  font-size: 16px;
+  margin: 6px 0;
+}
+
+/* Mission 5: write your @media rule here 👇 */
